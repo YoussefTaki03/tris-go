@@ -1,0 +1,15 @@
+# dipendenze e build
+node_modules/
+dist/
+.angular/
+target/
+bin/
+obj/
+
+# file locali
+.env
+*.local
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
